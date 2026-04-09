@@ -86,6 +86,3 @@ A professional RESTful API designed to power a modern travel planning platform. 
     mvn clean install
     mvn spring-boot:run
     ```
-
-##  License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
